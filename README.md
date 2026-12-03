@@ -1,8 +1,9 @@
 # LAB 19 - SQL Synthetic Dataset Generator
 
-**Team:** Kindred
-**Track:** L3B – Track 3
+**Name:** Nguyễn Tài Minh Huy - 2A202603828
+**Track:** L3B - Track 3
 **Date:** 03/12/2026
+- **Submission Type:** Individual
 
 ## 1. Ý tưởng và mục tiêu
 
@@ -262,6 +263,12 @@ Lab đã xây dựng được một pipeline sinh và lọc dữ liệu SQL bằ
 Kết quả thực nghiệm cho thấy verifier có thể kiểm tra SQL trên nhiều biến thể database, phát hiện hardcoded answers và loại bỏ các mẫu sai được thiết kế có chủ đích.
 
 Các lỗi API cũng cho thấy tầm quan trọng của retry, rate limiting và cơ chế dừng khi lỗi liên tục trong quá trình xây dựng hệ thống AI.
+
+## AI Coding Assistant Disclosure
+
+Sử dụng ChatGPT để hỗ trợ thiết kế, kiểm thử, phân tích lỗi và soạn thảo tài liệu.
+
+Các kết quả thực nghiệm được chạy và kiểm tra trên máy tính cá nhân.
 
 ## References
 
