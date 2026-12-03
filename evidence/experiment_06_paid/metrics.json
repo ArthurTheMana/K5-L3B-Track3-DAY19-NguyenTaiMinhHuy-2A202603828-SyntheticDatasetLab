@@ -1,0 +1,22 @@
+{
+  "model": "liquid/lfm-3-1.7b",
+  "planned_attempts": 15,
+  "attempted": 15,
+  "verified": 10,
+  "accepted": 10,
+  "rejected": 0,
+  "generation_errors": 5,
+  "pass_rate": 1.0,
+  "end_to_end_success_rate": 0.6667,
+  "observed_tasks": [
+    "T11",
+    "T13",
+    "T14",
+    "T15"
+  ],
+  "task_coverage": 0.8,
+  "mixed_tasks": [],
+  "error_reasons": {
+    "Empty model response after retries; finish_reason=length": 5
+  }
+}
