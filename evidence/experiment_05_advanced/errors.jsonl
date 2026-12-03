@@ -1,0 +1,1 @@
+{"task_id": "T11", "question": "Find the names of products whose price is higher than the average price of products in their own category.", "attempt": 1, "model": "liquid/lfm-3-1.7b:free", "reason": "generation_error", "detail": "HTTP Error 429: Too Many Requests"}

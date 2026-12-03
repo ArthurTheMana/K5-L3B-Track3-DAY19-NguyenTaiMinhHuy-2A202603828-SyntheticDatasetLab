@@ -1,0 +1,53 @@
+
+TASKS = [
+    {
+        "id": "T01",
+        "question": "Find the names of products with price greater than 100.",
+        "reference_sql": "SELECT name FROM products WHERE price > 100"
+    },
+    {
+        "id": "T02",
+        "question": "Find the names of all Electronics products.",
+        "reference_sql": "SELECT name FROM products WHERE category = 'Electronics'"
+    },
+    {
+        "id": "T03",
+        "question": "Count the total number of products.",
+        "reference_sql": "SELECT COUNT(*) FROM products"
+    },
+    {
+        "id": "T04",
+        "question": "Find the names of products that are out of stock.",
+        "reference_sql": "SELECT name FROM products WHERE stock = 0"
+    },
+    {
+        "id": "T05",
+        "question": "Calculate the total stock of all products.",
+        "reference_sql": "SELECT SUM(stock) FROM products"
+    },
+    {
+        "id": "T06",
+        "question": "Find the highest product price.",
+        "reference_sql": "SELECT MAX(price) FROM products"
+    },
+    {
+        "id": "T07",
+        "question": "Count products in each category. Return category and count.",
+        "reference_sql": "SELECT category, COUNT(*) FROM products GROUP BY category"
+    },
+    {
+        "id": "T08",
+        "question": "Calculate total inventory value for each category. Return category and value.",
+        "reference_sql": "SELECT category, SUM(price * stock) FROM products GROUP BY category"
+    },
+    {
+        "id": "T09",
+        "question": "Find the names of products priced above the average product price.",
+        "reference_sql": "SELECT name FROM products WHERE price > (SELECT AVG(price) FROM products)"
+    },
+    {
+        "id": "T10",
+        "question": "Find the names of products with price between 50 and 300 inclusive and stock greater than 10.",
+        "reference_sql": "SELECT name FROM products WHERE price BETWEEN 50 AND 300 AND stock > 10"
+    }
+]

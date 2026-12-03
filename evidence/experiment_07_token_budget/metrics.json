@@ -1,0 +1,13 @@
+{
+  "model": "liquid/lfm-3-1.7b",
+  "task_id": "T12",
+  "max_output_tokens": 4096,
+  "planned_attempts": 3,
+  "attempted": 3,
+  "verified": 3,
+  "accepted": 3,
+  "rejected": 0,
+  "generation_errors": 0,
+  "pass_rate": 1.0,
+  "end_to_end_success_rate": 1.0
+}

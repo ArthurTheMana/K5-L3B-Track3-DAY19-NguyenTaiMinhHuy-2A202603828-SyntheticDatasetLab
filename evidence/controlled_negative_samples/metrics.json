@@ -1,0 +1,7 @@
+{
+  "source": "manual_controlled_negative",
+  "total_samples": 15,
+  "correctly_rejected": 15,
+  "false_accepts": 0,
+  "detection_rate": 1.0
+}

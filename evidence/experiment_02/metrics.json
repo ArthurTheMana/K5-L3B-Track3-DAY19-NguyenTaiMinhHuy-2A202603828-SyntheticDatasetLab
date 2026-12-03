@@ -1,0 +1,14 @@
+{
+  "attempted": 20,
+  "verified": 20,
+  "accepted": 20,
+  "rejected": 0,
+  "generation_errors": 0,
+  "pass_rate": 1.0,
+  "rejection_rate": 0.0,
+  "mixed_tasks": [],
+  "mixed_task_count": 0,
+  "observed_tasks": 10,
+  "mixed_task_rate": 0.0,
+  "rejection_reasons": {}
+}
